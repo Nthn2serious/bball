@@ -1,0 +1,97 @@
+Location: bball
+Filename: info.txt
+
+			Running
+1. Name: Lightning
+   Description: Stop (1 whistle) Sprint (2 whistles) Jog (3 whistles)  
+
+2. Name: 1 Quarter
+   Description: free 1/4 and back
+
+3. Name: 2 Quarters
+   Description: Sprint 1/2 and back
+
+4. Name: 3 Quarters
+   Description: Sprint 3/4 and back
+
+5. Name: 4 Quarters
+   Description: Sprint 1 court and back
+
+			Drills
+1. Name: Chopped
+   Description: 45 degrees chop feet
+
+2. Name: Slide
+   Description: 45 degrees big step and slide 
+
+3. Name: Chop_Slide
+   Description: 45 degrees chop feet slide
+                1 2 3 4 5 players (use lines)
+4. Name: Chop_Slide_Court
+   Description: 45 degrees chop feet on the court
+		1 2 3 4 5 players
+
+			Games
+1. Name: Help_Side
+   Description: Only help side can help the player guarding the ball
+		If he doesn't shoot defense must get a steal
+		Man w/ ball in your zone try to get it if you get it you keep it
+		Must shoot from a guarded zone
+		Once ball is shot it is live
+		Upon missed shot you have to take the ball safely behind the 3pt line
+		
+		Offensive Rebounds
+		__________________
+			* Do not have to take the ball back
+		Defensive Rebounds
+		__________________
+			* Take the ball to the other end to score
+		Steals
+		______
+			* Take the ball to the other end to score
+			* Everyone else must get to a zone on the other end
+		Block
+		_____
+			* Take the ball to the other end to score
+
+		Players on the side
+		___________________
+			* Lined up at half court
+			* Sprint to a open zone on defense if ball side cannot help
+
+		Turnover (Committed)
+		________
+			* Only the player who committed the turnover can try to get the ball back before it gets to half court
+			* Once the ball makes it past half court the player who committed the turnover must get off
+			  and go the the back of the line
+   Players:
+	2 on offense 3 on defense
+		1 2 3 4 5 players
+		Drills: Dribbling
+
+2. Name: Ball_Side
+   Description: Only ball side player can help to stop the ball
+		Only for middle drives
+		Player who got beat is now help sprint to open man
+
+		Rules
+		_____
+			Defense
+			_______
+
+			* If you beat on defense you must call for help and sprint to help!
+			* Only 
+
+Parenthesis
+
+(use lines) Look at the lines on the court and slide
+
+(Committed) Player with ball decision committed
+
+(Defensive Position) Sit down, hand in c-lane, opposite hand in p-lane
+
+(Zone Position) Get big and wide arms out palms towards the ball and man
+
+(Man Postion) Palms up, force a weak side w/ legs and push up
+
+(Defensive Mentality) Try to get the ball and protect the basket

@@ -1,0 +1,40 @@
+Location: bball
+Filename: info.txt
+
+			Running
+1. Name: Lightning
+
+2. Name: 1 Quarter
+
+3. Name: 2 Quarters
+
+4. Name: 3 Quarters
+
+5. Name: 4 Quarters
+
+			Drills
+1. Name: Chopped
+
+2. Name: Slide
+
+3. Name: Chop_Slide
+
+4. Name: Chop_Slide_Court
+
+			Defense
+1. Name: Shell
+
+2. Name: Deny
+
+3. Name: Box out and Rebound
+
+4. Name: Transition Defense
+
+			Games
+1. Name: Help_Side
+
+2. Name: Ball_Side
+
+3. Name: 7s
+
+4. Name: King_Of_The_Court

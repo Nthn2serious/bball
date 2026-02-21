@@ -1,0 +1,48 @@
+#!/bin/bash
+#
+
+#######################################################
+#			SOURCES
+#######################################################
+source ./bball
+#######################################################
+# 			VARIABLES
+#######################################################
+count=1
+term=""
+#######################################################
+# 			SCRIPT BEGINS
+#######################################################
+#######################################################
+#
+# 1. Shows the files based on user numerical input
+#
+#######################################################
+while [ $count != 0 ];
+do
+	if [ "$term" != "q" ];
+	then
+		echo "Enter number of file you want to view or press 'q' to quit."
+		printf "%s\n" "${drills[@]}" | nl
+		# read user input
+		read term
+		if [ "$term" == "q" ];
+		then
+			echo
+			echo " Exiting Now..."
+			echo
+			count=0
+		else	
+			# check if user wants to quit
+			((term--))
+			file=${files[$term]}
+			drill=${drills[$term]}
+			echo
+			echo "### $drill ###"
+			echo
+			cat $FILE/$file
+			echo
+		fi
+	fi
+done
+

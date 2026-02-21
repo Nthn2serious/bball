@@ -1,0 +1,54 @@
+#!/bin/bash
+
+#######################################################
+#
+# Script Name: bball_FILEs
+#
+# Purpose: Create a practice plan based upon input from
+#		user.
+# Date Written: Dec. 25, 2025
+#
+# Author: Brandon Oliver
+#
+# Modifications:
+#
+#	Dec. 29, 2025
+#		* Adding levels to the drills
+#
+#######################################################
+
+# CONSTANT VARIABLES
+DATE=`date +%d-%m-%Y`
+COUNT=1
+FILE="$HOME/bball/files"
+FILE_COUNT=$(ls -l $FILE | awk 'NR > 1 { print $9}' | wc -l)
+TEMP_FILE="$HOME/tmp/practice_plan.txt"
+LEVEL=3
+declare -a files
+declare -a drills
+# Editing the temp FILE
+touch $TEMP_FILE
+
+cat <<EOF > $TEMP_FILE
+
+#################################################
+#
+# Practice plan for $DATE
+#
+##################################################
+
+EOF
+list_files() {
+	echo "Welcome to the practice plan script"
+	echo ""
+	while [ $COUNT -le $FILE_COUNT ];
+	do
+	        filename=$(ls -l $FILE | awk 'NR > 1 {print $9}' | cut -d$'\n' -f $COUNT)
+	        drillname=$(echo "$filename" | cut -d '.' -f 1)
+        	files+=("$filename")
+        	drills+=("$drillname")
+		((COUNT++))
+	done
+}
+
+list_files
